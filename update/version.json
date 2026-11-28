@@ -1,11 +1,11 @@
 {
   "version": "1.2.0.8",
  "releaseNotes": [
-  "Tối ưu tốc độ xử lý, tăng độ ổn định và an toàn dữ liệu."
+  "Tối ưu tốc độ xử lý, tối ưu hệ thống, tăng độ ổn định và an toàn dữ liệu."
 ],
   "app": {
-    "url": "https://github.com/tranhoa1991gl/MyShopUpdate/releases/download/v1.2.0.8/HoaTranPOS_Update_1.2.0.8_x86_20261128_194827_456de828.zip",
-    "sha256": "f6c67301deb229bf43fca4c5b68d13cf1adf4974acb4c0ae8f1dfb75590ff682"
+    "url": "https://github.com/tranhoa1991gl/MyShopUpdate/releases/download/v1.2.0.8/HoaTranPOS_Update_1.2.0.8_x86_20261129_060826_3807e441.zip",
+    "sha256": "be33d631563b5d03aa87cef153b62f66082ded2362106255c3e4b749c972a632"
   },
   "sqlScripts": [
     {
