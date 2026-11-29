@@ -1,11 +1,11 @@
 {
-  "version": "1.2.0.8",
+  "version": "1.2.0.9",
  "releaseNotes": [
-  "Tối ưu tốc độ xử lý, tối ưu hệ thống, tăng độ ổn định và an toàn dữ liệu."
+  "Nâng cấp và tối ưu tính năng Trả góp tại cửa hàng (tính năng nâng cao dành cho cửa hàng tự bán trả góp trực tiếp với khách, không thông qua công ty tài chính)"
 ],
   "app": {
-    "url": "https://github.com/tranhoa1991gl/MyShopUpdate/releases/download/v1.2.0.8/HoaTranPOS_Update_1.2.0.8_x86_20261129_060826_3807e441.zip",
-    "sha256": "be33d631563b5d03aa87cef153b62f66082ded2362106255c3e4b749c972a632"
+    "url": "https://github.com/tranhoa1991gl/MyShopUpdate/releases/download/v1.2.0.9/HoaTranPOS_Update_1.2.0.9_x86_20261130_063056_43c0bab0.zip",
+    "sha256": "ff62952289f4b6988423d3641d053880cb1478316dc1794b8bd1e12f19d7eb2f"
   },
   "sqlScripts": [
     {
