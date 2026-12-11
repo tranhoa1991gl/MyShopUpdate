@@ -1,13 +1,11 @@
 {
-  "version": "1.2.1.0",
+  "version": "1.2.1.1",
  "releaseNotes": [
-  "Bổ sung thành phẩm độc bản. Khi bật tùy chọn ẩn, mặt hàng đã bán hết sẽ tự ẩn khỏi danh sách hàng hóa. Có thể xem lại bằng bộ lọc Đã bán (độc bản)",
-   "Bổ sung xuất Excel tờ khai thuế mẫu 01/CNKD cho hộ kinh doanh, cá nhân kinh doanh theo Thông tư 50/2026/TT-BTC.",
-   "Cho phép liên kết khách hàng và nhà cung cấp của cùng một đối tác để đối trừ công nợ phải thu và phải trả."
+  "Nâng cấp hệ thống"
 ],
   "app": {
-    "url": "https://github.com/tranhoa1991gl/MyShopUpdate/releases/download/v1.2.1.0/HoaTranPOS_Update_1.2.1.0_x86_20261209_121524_f1330d3e.zip",
-    "sha256": "0d9d387cb991c9b6874e47af7faa6cb054f872b32b7ab1ad1d3af432ca002aa9"
+    "url": "https://github.com/tranhoa1991gl/MyShopUpdate/releases/download/v.1.2.1.1/HoaTranPOS_Update_1.2.1.1_x86_20261211_190400_de0c298e.zip",
+    "sha256": "a9dcfdf22f418ed61280fb5c3f899ba6e140645ad7958b6366d2665eb68d819e"
   },
   "sqlScripts": [
     {
