@@ -1,11 +1,14 @@
 {
-  "version": "1.2.1.1",
+  "version": "1.2.1.2",
  "releaseNotes": [
-  "Nâng cấp hệ thống"
+  "Bổ sung chức năng bật/tắt nhanh hiển thị mã QR trên hóa đơn theo nhu cầu sử dụng thực tế của khách hàng.",
+   "HoaTran POS luôn lắng nghe và tiếp thu những ý kiến đóng góp từ quý khách hàng để ngày càng hoàn thiện phần mềm.",
+   "Quý khách có nhu cầu bổ sung tính năng, cải thiện phần mềm hoặc có ý tưởng mới, đừng ngần ngại liên hệ với Admin nhé!",
+   "❤️ Mỗi ý kiến đóng góp của quý khách đều là động lực để HoaTran POS ngày càng hoàn thiện và phát triển."
 ],
   "app": {
-    "url": "https://github.com/tranhoa1991gl/MyShopUpdate/releases/download/v.1.2.1.1/HoaTranPOS_Update_1.2.1.1_x86_20261211_190400_de0c298e.zip",
-    "sha256": "a9dcfdf22f418ed61280fb5c3f899ba6e140645ad7958b6366d2665eb68d819e"
+    "url": "https://github.com/tranhoa1991gl/MyShopUpdate/releases/download/v1.2.1.2/HoaTranPOS_Update_1.2.1.2_x86_20261213_130650_b9fa19d9.zip",
+    "sha256": "89ce317b7c8c509ef4da6ab6c88fff1dfa78d5685eab4b2282a2c08b715ea55b"
   },
   "sqlScripts": [
     {
