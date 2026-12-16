@@ -12,46 +12,6 @@
   },
   "sqlScripts": [
     {
-      "migrationId": "20261003_Pinned_Products",
-      "url": "https://raw.githubusercontent.com/tranhoa1991gl/MyShopUpdate/main/sql/20261003_Pinned_Products.sql",
-      "sha256": "ba4b5e96115544d9195fd1d8acbb1651ef8096e7502f230cbaae531feef0c237"
-    },
-    {
-      "migrationId": "20261004_Delivery_Stock_Integrity",
-      "url": "https://raw.githubusercontent.com/tranhoa1991gl/MyShopUpdate/main/sql/20261004_Delivery_Stock_Integrity.sql",
-      "sha256": "552a52d2702edcae9566be1aafcc9393e2b538756b3139dabd4286621686ad33"
-    },
-    {
-      "migrationId": "20261014_Operations_Upgrade",
-      "url": "https://raw.githubusercontent.com/tranhoa1991gl/MyShopUpdate/main/sql/20261014_Operations_Upgrade.sql",
-      "sha256": "b9a24da8e700ab1663c4d6ce03097a07e5767ff4a93b52a949df586b8cd7e01a"
-    },
-    {
-      "migrationId": "20261016_Operations_Extensions",
-      "url": "https://raw.githubusercontent.com/tranhoa1991gl/MyShopUpdate/main/sql/20261016_Operations_Extensions.sql",
-      "sha256": "d0446a72d2a6a6cdb0ad75e3e91070a0800516765a84f7a5ea0892cb0d02f34a"
-    },
-    {
-      "migrationId": "20261020_Fix_Service_Product_Support",
-      "url": "https://raw.githubusercontent.com/tranhoa1991gl/MyShopUpdate/main/sql/20261020_Fix_Service_Product_Support.sql",
-      "sha256": "fd3a134779455dacb78715bd0439e27ca58bde50e8c32a41f9b0175c4b039e5a"
-    },
-    {
-      "migrationId": "20261020_Fix_Combo_Inventory_Movement_Report",
-      "url": "https://raw.githubusercontent.com/tranhoa1991gl/MyShopUpdate/main/sql/20261020_Fix_Combo_Inventory_Movement_Report.sql",
-      "sha256": "81fcb991e493d0dc15564cf404c4e0a2bf455152fd95583d42b96402972774fa"
-    },
-    {
-      "migrationId": "20261021_Customer_Tax_Code",
-      "url": "https://raw.githubusercontent.com/tranhoa1991gl/MyShopUpdate/main/sql/20261021_Customer_Tax_Code.sql",
-      "sha256": "bd0a36f228871f8820bf00e8cbce7c416ff469fb6f91d499dc04a0e370fd48a2"
-    },
-    {
-      "migrationId": "20260927_Multiple_Qr_Accounts",
-      "url": "https://raw.githubusercontent.com/tranhoa1991gl/MyShopUpdate/main/sql/20260927_Multiple_Qr_Accounts.sql",
-      "sha256": "1f11f9776b16aa6408c2f7fffe7017c3df498713a5b82a991bb9611bcf0621b7"
-    },
-    {
       "migrationId": "20261027_Shop_Installments",
       "url": "https://raw.githubusercontent.com/tranhoa1991gl/MyShopUpdate/main/sql/20261027_Shop_Installments.sql",
       "sha256": "c3cd63ea24fb88fcba3d819c65a1900594dfab9143cb231c91f8d6434fc98620"
