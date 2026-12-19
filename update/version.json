@@ -1,12 +1,12 @@
 {
-  "version": "1.2.1.4",
+  "version": "1.2.1.5",
  "releaseNotes": [
-  "Fix sổ quỹ",
-   "Bổ sung nhóm giá cho biến thể giống như sản phẩm chính"
+  "Bổ sung danh mục cho Sổ quỹ",
+   "Thêm chức năng cài chọn bảng giá theo số lượng sản phẩm tự động"
 ],
   "app": {
-    "url": "https://github.com/tranhoa1991gl/MyShopUpdate/releases/download/v1.2.1.4/HoaTranPOS_Update_1.2.1.4_x86_20261219_105030_a05918d4.zip",
-    "sha256": "93e3a95746f0b75899e7fbc6a6a7a5439b1a5fd8b15d786f3239f81de11c8e47"
+    "url": "https://github.com/tranhoa1991gl/MyShopUpdate/releases/download/v1.2.1.5/HoaTranPOS_Update_1.2.1.5_x86_20261219_143647_69a6e6b1.zip",
+    "sha256": "6b1e3d56fb0f54157d20868c478f1017733a88930b038df46041ceb206908f41"
   },
   "sqlScripts": [
     {
