@@ -1,68 +1,18 @@
 {
-  "version": "1.2.1.5",
+  "version": "1.2.1.6",
   "releaseNotes": [
     "Nâng cấp tính năng thiết kế mẫu hóa đơn.",
     "Bổ sung tùy chọn in hai mặt.",
     "Cho phép xóa hóa đơn bán hàng và phiếu nhập hàng, tự động khôi phục tồn kho, cập nhật công nợ và xóa các phiếu thu chi liên quan.",
     "Tự động dọn các hóa đơn đã hủy trước đây đủ điều kiện xử lý.",
     "Bỏ tích mặc định thu nợ cũ khi bán hàng.",
-    "Tối ưu giao diện và khắc phục một số lỗi."
+    "Tối ưu giao diện và nâng cấp hệ thống."
   ],
   "app": {
-    "url": "https://github.com/tranhoa1991gl/MyShopUpdate/releases/download/v1.2.1.6/HoaTranPOS_Update_1.2.1.6_x86_20261221_053253_605cfcf6.zip",
-    "sha256": "e8930c26177f363a392f9738137f3bb4d6bbd11b10488c8680e658c3e0b3af73"
+    "url": "https://github.com/tranhoa1991gl/MyShopUpdate/releases/download/v1.2.1.6/HoaTranPOS_Update_1.2.1.6_x86_20261221_065004_5e967509.zip",
+    "sha256": "978f24ed3b29abcbadc7b5e83a16e1eebb884aa988a0b130929b8fc83d861ea3"
   },
   "sqlScripts": [
-    {
-      "migrationId": "20261027_Shop_Installments",
-      "url": "https://raw.githubusercontent.com/tranhoa1991gl/MyShopUpdate/main/sql/20261027_Shop_Installments.sql",
-      "sha256": "c3cd63ea24fb88fcba3d819c65a1900594dfab9143cb231c91f8d6434fc98620"
-    },
-    {
-      "migrationId": "20261108_Loyalty_Product_Category_Points",
-      "url": "https://raw.githubusercontent.com/tranhoa1991gl/MyShopUpdate/main/sql/20261108_Loyalty_Product_Category_Points.sql",
-      "sha256": "5219ded0b61aeb49aa886ebd84b50e5c0ce5888c2912b7af073d635d6ce1318f"
-    },
-    {
-      "migrationId": "20261118_Purchase_Shipping_Fee",
-      "url": "https://raw.githubusercontent.com/tranhoa1991gl/MyShopUpdate/main/sql/20261118_Purchase_Shipping_Fee.sql",
-      "sha256": "6053970b022957e815920fc706cf56e35e3cc4604d082de8d3827493f5adb1b0"
-    },
-    {
-      "migrationId": "20261118_Purchase_Line_Discount",
-      "url": "https://raw.githubusercontent.com/tranhoa1991gl/MyShopUpdate/main/sql/20261118_Purchase_Line_Discount.sql",
-      "sha256": "49be1b2730a185f493e065414d61164a664957a0c85a95562569a15cb4924687"
-    },
-    {
-      "migrationId": "20261119_Seed_Cashbook_Opening_Balance",
-      "url": "https://raw.githubusercontent.com/tranhoa1991gl/MyShopUpdate/main/sql/20261119_Seed_Cashbook_Opening_Balance.sql",
-      "sha256": "75e9d54096c5925dd04732caf980fae892375332f73c5003e62c313e6f029a14"
-    },
-        {
-      "migrationId": "20261119_Fix_Missing_Serials_Import5",
-      "url": "https://raw.githubusercontent.com/tranhoa1991gl/MyShopUpdate/main/sql/20261119_Fix_Missing_Serials_Import5.sql",
-      "sha256": "c0cc520907ba0a378786ad7db1ed3e256644b5f28a388b1649908ad93f81034e"
-    },
-    {
-      "migrationId": "20261120_Promotion_BuyX_GetY",
-      "url": "https://raw.githubusercontent.com/tranhoa1991gl/MyShopUpdate/main/sql/20261120_Promotion_BuyX_GetY.sql",
-      "sha256": "e955b8c9adff600d3e8c75871acbad5373bd53ce6e52b7a2a0e2a2cb214a5b37"
-    },
-    {
-      "migrationId": "20261124_Combo_Variants_Support",
-      "url": "https://raw.githubusercontent.com/tranhoa1991gl/MyShopUpdate/main/sql/20261124_Combo_Variants_Support.sql",
-      "sha256": "55c8901b33fbb24ea44f611021612705c1d6fb639dafb0b5e2a2a35f6735b5a1"
-    },
-    {
-      "migrationId": "20261124_Seed_Loyalty_Point_Settings",
-      "url": "https://raw.githubusercontent.com/tranhoa1991gl/MyShopUpdate/main/sql/20261124_Seed_Loyalty_Point_Settings.sql",
-      "sha256": "50ecc87e732890a00dd4e2a0159e28fce72dbca20e8f0873fbb37e6db835a8ec"
-    },
-    {
-      "migrationId": "20261124_Review_Variant_Sell_Prices",
-      "url": "https://raw.githubusercontent.com/tranhoa1991gl/MyShopUpdate/main/sql/20261124_Review_Variant_Sell_Prices.sql",
-      "sha256": "d9bc43308540f6c0f2650d6b16f0cb0d2d273dde4544fb496863cf8a12a98b48"
-    },
     {
       "migrationId": "20261126_Security_And_Performance_Hardening",
       "url": "https://raw.githubusercontent.com/tranhoa1991gl/MyShopUpdate/main/sql/20261126_Security_And_Performance_Hardening.sql",
