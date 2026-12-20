@@ -1,12 +1,16 @@
 {
-  "version": "1.2.1.5",
- "releaseNotes": [
-  "Bổ sung danh mục cho Sổ quỹ",
-   "Thêm chức năng cài chọn bảng giá theo số lượng sản phẩm tự động"
-],
+  "version": "1.2.1.6",
+  "releaseNotes": [
+    "Nâng cấp tính năng thiết kế mẫu hóa đơn.",
+    "Bổ sung tùy chọn in hai mặt.",
+    "Cho phép xóa hóa đơn bán hàng và phiếu nhập hàng, tự động khôi phục tồn kho, cập nhật công nợ và xóa các phiếu thu chi liên quan.",
+    "Tự động dọn các hóa đơn đã hủy trước đây đủ điều kiện xử lý.",
+    "Bỏ tích mặc định thu nợ cũ khi bán hàng.",
+    "Tối ưu giao diện và khắc phục một số lỗi."
+  ],
   "app": {
-    "url": "https://github.com/tranhoa1991gl/MyShopUpdate/releases/download/v1.2.1.5/HoaTranPOS_Update_1.2.1.5_x86_20261219_143647_69a6e6b1.zip",
-    "sha256": "6b1e3d56fb0f54157d20868c478f1017733a88930b038df46041ceb206908f41"
+    "url": "https://github.com/tranhoa1991gl/MyShopUpdate/releases/download/v1.2.1.6/HoaTranPOS_Update_1.2.1.6_x86_20261221_053253_605cfcf6.zip",
+    "sha256": "e8930c26177f363a392f9738137f3bb4d6bbd11b10488c8680e658c3e0b3af73"
   },
   "sqlScripts": [
     {
