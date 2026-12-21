@@ -1,11 +1,11 @@
 {
-  "version": "1.2.1.7",
+  "version": "1.2.1.8",
   "releaseNotes": [
     "Tối ưu hóa đơn khổ A4/A5"
   ],
   "app": {
-    "url": "https://github.com/tranhoa1991gl/MyShopUpdate/releases/download/v1.2.1.7/HoaTranPOS_Update_1.2.1.7_x86_20261221_215903_48d3e436.zip",
-    "sha256": "5a283eef94d91465ca155f3548500bc7bf919b02346d34131c02c3a372136c72"
+    "url": "https://github.com/tranhoa1991gl/MyShopUpdate/releases/download/v1.2.1.8/HoaTranPOS_Update_1.2.1.8_x86_20261221_223231_aa37136e.zip",
+    "sha256": "f0d0e2885a9a135a72513ff7341fbbcd9afb293fab3675ae3d6531098c5ad3b0"
   },
   "sqlScripts": [
     {
