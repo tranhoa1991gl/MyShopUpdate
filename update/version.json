@@ -1,16 +1,11 @@
 {
-  "version": "1.2.1.6",
+  "version": "1.2.1.7",
   "releaseNotes": [
-    "Nâng cấp tính năng thiết kế mẫu hóa đơn.",
-    "Bổ sung tùy chọn in hai mặt.",
-    "Cho phép xóa hóa đơn bán hàng và phiếu nhập hàng, tự động khôi phục tồn kho, cập nhật công nợ và xóa các phiếu thu chi liên quan.",
-    "Tự động dọn các hóa đơn đã hủy trước đây đủ điều kiện xử lý.",
-    "Bỏ tích mặc định thu nợ cũ khi bán hàng.",
-    "Tối ưu giao diện và nâng cấp hệ thống."
+    "Tối ưu hóa đơn khổ A4/A5"
   ],
   "app": {
-    "url": "https://github.com/tranhoa1991gl/MyShopUpdate/releases/download/v1.2.1.6/HoaTranPOS_Update_1.2.1.6_x86_20261221_065004_5e967509.zip",
-    "sha256": "978f24ed3b29abcbadc7b5e83a16e1eebb884aa988a0b130929b8fc83d861ea3"
+    "url": "https://github.com/tranhoa1991gl/MyShopUpdate/releases/download/v1.2.1.7/HoaTranPOS_Update_1.2.1.7_x86_20261221_215903_48d3e436.zip",
+    "sha256": "5a283eef94d91465ca155f3548500bc7bf919b02346d34131c02c3a372136c72"
   },
   "sqlScripts": [
     {
