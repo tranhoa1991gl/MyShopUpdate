@@ -1,16 +1,12 @@
 {
-  "version": "1.2.1.9",
+  "version": "1.2.2.0",
   "releaseNotes": [
-    "Thêm cột Giá vốn trong Bảng giá biến thể để chỉnh sửa trực tiếp từng biến thể.",
-    "Ngăn ghi đè giá vốn khi máy khác vừa cập nhật biến thể.",
-    "Tải hóa đơn dạng ảnh PNG, Excel hoặc PDF ngay trên màn hình bán hàng.",
-    "Cho phép ẩn hoặc hiện nút Tải hóa đơn trong phần Thiết lập & Hiển thị.",
-    "Tự ẩn dòng chiết khấu trên hóa đơn khi không giảm giá toàn đơn.",
-    "Chỉ hiển thị và cộng nợ cũ vào tổng thanh toán khi chọn Thu nợ cũ cùng hóa đơn. Nếu thu một phần, chỉ cộng số tiền đã chọn."
+    "Bổ sung chức năng in lại hóa đơn bán hàng, nhập hàng, tích chọn hàng loạt",
+    "Thêm chức năng cài mặc định bảng giá khi bán"
   ],
   "app": {
-    "url": "https://github.com/tranhoa1991gl/MyShopUpdate/releases/download/v1.2.1.9/HoaTranPOS_Update_1.2.1.9_x86_20261223_162634_ad31961e.zip",
-    "sha256": "3e7c7e1165ce31750c1ba79c0d41554229155fde1fa54b6ebb0e7953ca45a5a8"
+    "url": "https://github.com/tranhoa1991gl/MyShopUpdate/releases/download/v1.2.2.0/HoaTranPOS_Update_1.2.2.0_x86_20261224_150444_d711da51.zip",
+    "sha256": "abf26a796c7c4d4ffdd86b666c98ab8f45ccc854615282a86eed1e385eeaffd9"
   },
   "sqlScripts": [
     {
