@@ -1,12 +1,21 @@
 {
-  "version": "1.2.2.0",
+  "version": "1.2.2.1",
   "releaseNotes": [
-    "Bổ sung chức năng in lại hóa đơn bán hàng, nhập hàng, tích chọn hàng loạt",
-    "Thêm chức năng cài mặc định bảng giá khi bán"
+    "Bổ sung tính năng chuyên dụng cho cửa hàng vật liệu xây dựng.",
+    "Tính vật liệu, diện tích, hao hụt và tự động quy đổi đơn vị.",
+    "Tự động tính giá bán theo quy đổi và cảnh báo chênh lệch giá.",
+    "Quản lý công trình, hàng gửi kho và giao hàng nhiều chuyến.",
+    "Xác nhận giao hàng, hàng nhận thiếu và tiền tài xế thu hộ.",
+    "Bổ sung phí vận chuyển và bốc xếp.",
+    "Nâng cấp trả hàng, đổi hàng và cấn trừ công nợ.",
+    "Cải tiến giao diện, mẫu in hóa đơn và xuất Excel.",
+    "Cải thiện quản lý giá vốn, tồn kho, sổ quỹ và điểm tích lũy.",
+    "Tăng cường bảo vệ dữ liệu, khắc phục các lỗi phát sinh.",
+	"Thay đổi icon giao diện"
   ],
   "app": {
-    "url": "https://github.com/tranhoa1991gl/MyShopUpdate/releases/download/v1.2.2.0/HoaTranPOS_Update_1.2.2.0_x86_20261224_150444_d711da51.zip",
-    "sha256": "abf26a796c7c4d4ffdd86b666c98ab8f45ccc854615282a86eed1e385eeaffd9"
+    "url": "https://github.com/tranhoa1991gl/MyShopUpdate/releases/download/v1.2.2.1/HoaTranPOS_Update_1.2.2.1_x86_20261227_220621_6a681fad.zip",
+    "sha256": "1429777f3d9429fe6ab014ffbf8e0c767a29eee2914ee485a73d16dd9a16fa35"
   },
   "sqlScripts": [
     {
