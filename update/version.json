@@ -1,11 +1,12 @@
 {
-  "version": "1.2.2.2",
+  "version": "1.2.2.3",
   "releaseNotes": [
-    "Nâng cấp giao diện mới, tối ưu ứng dụng"
+    "Tối ưu độ mượt và khả năng phản hồi của thanh menu.",
+	"Bổ sung tính năng Thùng rác, cho phép khôi phục hóa đơn và các chứng từ quan trọng khi vô tình xóa hoặc hủy nhầm."
   ],
   "app": {
-    "url": "https://github.com/tranhoa1991gl/MyShopUpdate/releases/download/v1.2.2.2/HoaTranPOS_Update_1.2.2.2_x86_20270101_005747_257512a9.zip",
-    "sha256": "d287d03f5fb1dd953fe0b64f93750c697fa0fa382f3d3f8bea12a60abb8ea2c3"
+    "url": "https://github.com/tranhoa1991gl/MyShopUpdate/releases/download/v1.2.2.3/HoaTranPOS_Update_1.2.2.3_x86_20270102_072700_4e2682f9.zip",
+    "sha256": "9c81c7937a28f8e336dfcc9fa14a1b156f7aadba85dfee8c93266fcd51135764"
   },
   "sqlScripts": [
     {
